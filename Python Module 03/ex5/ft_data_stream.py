@@ -2,16 +2,15 @@
 # *************************************************************************** #
 #                                                                             #
 #                                                         :::      ::::::::   #
-#   ft_command_quest.py                                 :+:      :+:    :+:   #
+#   ft_data_stream.py                                   :+:      :+:    :+:   #
 #                                                     +:+ +:+         +:+     #
 #   By: berkceli <berkceli@student.42istanbul.com.tr+#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
-#   Created: 2026/04/25 23:40:12 by berkceli           #+#    #+#             #
-#   Updated: 2026/04/25 23:53:44 by berkceli          ###   ########.fr       #
+#   Created: 2026/05/06 15:34:27 by berkceli           #+#    #+#             #
+#   Updated: 2026/05/06 15:44:39 by berkceli          ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
-import sys
+import random
+import typing
 
-if (len(sys.argv) < 2):
-	print("No arguments ")

@@ -7,7 +7,7 @@
 #   By: berkceli <berkceli@student.42istanbul.com.tr+#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/04/25 23:40:12 by berkceli           #+#    #+#             #
-#   Updated: 2026/04/28 00:18:48 by berkceli          ###   ########.fr       #
+#   Updated: 2026/05/04 21:27:28 by berkceli          ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -22,10 +22,10 @@ def test_arg():
         print("No arguments provided!")
     else:
         print(f"Arguments received: {sum_arg - 1}")
-        sum: int = 1
-        while (sum < sum_arg):
-            print(f"Arguments {sum}: {sys.argv[sum]}")
-            sum += 1
+        i = 1
+        while (i < sum_arg):
+            print(f"Arguments {i}: {sys.argv[i]}")
+            i += 1
     print(f"Total arguments: {sum_arg}")
 
 
