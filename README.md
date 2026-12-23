@@ -24,14 +24,14 @@ I am a mechanical engineering student and I wanted a Python base I can build on 
 
 ## What is where
 
-87 `.py` files sit inside the module folders. Folder names are the ones I used in April, so keep the spaces: ` Python Module 00 ` has a space on both sides, and module 04 is called `Python Module 4` without zero padding.
+87 `.py` files sit inside the module folders. Folder names are the ones I used in April, so keep the spaces: ` Python Module 00 ` has a space on both sides, and the folders from 4 to 10 are not zero padded (`Python Module 4`, not `Python Module 04`).
 
 ` Python Module 00 /main.py` is the helper test script that came with the subject, not my code. `python0.pdf` in module 00 and `python5.pdf` in module 5 are the subjects themselves.
 
 ## Running one
 
 ```bash
-cd "Python Module 06"
+cd "Python Module 6"
 python3 ft_alembic_0.py
 ```
 
