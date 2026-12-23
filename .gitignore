@@ -8,3 +8,4 @@ venv/
 .continue/
 .env
 *.egg-info/
+*.pdf

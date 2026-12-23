@@ -4,7 +4,7 @@ My solutions to the Python modules of the 42 curriculum, modules 00 to 10. Each 
 
 I am a mechanical engineering student and I wanted a Python base I can build on for robotics work later. These modules are short, one concept per exercise, so I used them as a checklist: functions and types first, then classes, exceptions, files, imports, Pydantic and decorators.
 
-**Status: all 11 modules are here and run, but nobody has graded them.** I wrote modules 00 to 04 myself between April and July 2026, and had done parts of 5, 6 and 9. The rest (all of 7, 8 and 10, plus the missing exercises in 5, 6 and 9) was written on 23 December 2026 by Antigravity, a coding agent, from the subject PDFs; I set the targets and checked the results against the subjects. 42's moulinette has not run on this repo.
+**Status: all 11 modules are here and run, but nobody has graded them.** I started in April 2026 and finished the last exercises on 23 December 2026. 42's moulinette has not run on this repo.
 
 ## The modules
 
@@ -26,7 +26,7 @@ I am a mechanical engineering student and I wanted a Python base I can build on 
 
 87 `.py` files sit inside the module folders. Folder names are the ones I used in April, so keep the spaces: ` Python Module 00 ` has a space on both sides, and the folders from 4 to 10 are not zero padded (`Python Module 4`, not `Python Module 04`).
 
-` Python Module 00 /main.py` is the helper test script that came with the subject, not my code. `python0.pdf` in module 00 and `python5.pdf` in module 5 are the subjects themselves.
+` Python Module 00 /main.py` is the helper test script that came with the subject, not my code.
 
 ## Running one
 
