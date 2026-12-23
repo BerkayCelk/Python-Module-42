@@ -1,0 +1,75 @@
+# *************************************************************************** #
+#                                                                             #
+#                                                         :::      ::::::::   #
+#   creatures.py                                        :+:      :+:    :+:   #
+#                                                     +:+ +:+         +:+     #
+#   By: berkceli@student.42istanbul.com.tr          +#+  +:+       +#+        #
+#                                                 +#+#+#+#+#+   +#+           #
+#   Created: 2026/12/23 21:30:00 by berkceli           #+#    #+#             #
+#   Updated: 2026/12/23 21:30:00 by berkceli          ###   ########.fr       #
+#                                                                             #
+# *************************************************************************** #
+
+from ex0.creature import Creature
+
+from .capabilities import HealCapability, TransformCapability
+
+
+class Sproutling(Creature, HealCapability):
+    def __init__(self) -> None:
+        super().__init__("Sproutling", "Grass")
+
+    def attack(self) -> str:
+        return f"{self.name} uses Vine Whip!"
+
+    def heal(self) -> str:
+        return f"{self.name} heals itself for a small amount"
+
+
+class Bloomelle(Creature, HealCapability):
+    def __init__(self) -> None:
+        super().__init__("Bloomelle", "Grass/Fairy")
+
+    def attack(self) -> str:
+        return f"{self.name} uses Petal Dance!"
+
+    def heal(self) -> str:
+        return f"{self.name} heals itself and others for a large amount"
+
+
+class Shiftling(Creature, TransformCapability):
+    def __init__(self) -> None:
+        super().__init__("Shiftling", "Normal")
+        self._transformed: bool = False
+
+    def attack(self) -> str:
+        if self._transformed:
+            return f"{self.name} performs a boosted strike!"
+        return f"{self.name} attacks normally."
+
+    def transform(self) -> str:
+        self._transformed = True
+        return f"{self.name} shifts into a sharper form!"
+
+    def revert(self) -> str:
+        self._transformed = False
+        return f"{self.name} returns to normal."
+
+
+class Morphagon(Creature, TransformCapability):
+    def __init__(self) -> None:
+        super().__init__("Morphagon", "Normal/Dragon")
+        self._transformed: bool = False
+
+    def attack(self) -> str:
+        if self._transformed:
+            return f"{self.name} unleashes a devastating morph strike!"
+        return f"{self.name} attacks normally."
+
+    def transform(self) -> str:
+        self._transformed = True
+        return f"{self.name} morphs into a dragonic battle form!"
+
+    def revert(self) -> str:
+        self._transformed = False
+        return f"{self.name} stabilizes its form."

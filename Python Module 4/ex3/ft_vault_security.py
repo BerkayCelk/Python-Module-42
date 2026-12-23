@@ -7,7 +7,7 @@
 #   By: berkceli <berkceli@student.42istanbul.com.tr+#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/05/12 10:24:41 by berkceli           #+#    #+#             #
-#   Updated: 2026/05/12 18:45:46 by berkceli          ###   ########.fr       #
+#   Updated: 2026/05/12 20:10:50 by berkceli          ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -24,10 +24,10 @@ def secure_archive() -> tuple[bool, str]:
         return (True, "'Content successfully written to file'")
 
     except FileNotFoundError:
-        return (False, "Hata: Kaynak dosya"
-                "'ft_ancient_fragment.txt' bulunamadı.")
+        return (False, "Error opening file:"
+                "'ft_ancient_fragment.txt'")
     except Exception as e:
-        return (False, f"Beklenmedik bir güvenlik ihlali: {e}")
+        return (False, f"An unexpected error occurred: {e}")
 
 
 if __name__ == "__main__":

@@ -7,11 +7,11 @@
 #   By: berkceli <berkceli@student.42istanbul.com.tr+#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/04/26 17:42:14 by berkceli           #+#    #+#             #
-#   Updated: 2026/04/26 20:57:12 by berkceli          ###   ########.fr       #
+#   Updated: 2026/05/10 00:06:59 by berkceli          ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
-def garden_operations(operation_number: int) -> int:
+def garden_operations(operation_number: int) -> None:
     if (operation_number == 0):
         int("berkay")
     elif (operation_number == 1):

@@ -4,10 +4,10 @@
 #                                                         :::      ::::::::   #
 #   ft_custom_errors.py                                 :+:      :+:    :+:   #
 #                                                     +:+ +:+         +:+     #
-#   By: berkceli <berkceli@student.42istanbul.com.tr+#+  +:+       +#+        #
+#   By: berkceli@student.42istanbul.com.tr          +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/04/26 20:57:28 by berkceli           #+#    #+#             #
-#   Updated: 2026/04/27 22:36:53 by berkceli          ###   ########.fr       #
+#   Updated: 2026/06/25 11:03:07 by berkceli          ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -51,8 +51,3 @@ def test_error_types() -> None:
 
 if __name__ == "__main__":
     test_error_types()
-        
-    
-    
-    
-        
